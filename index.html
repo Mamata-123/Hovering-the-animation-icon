@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bottom Nav Animation</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <nav class="navigation">
+    <ul>
+      <li class="active" style="--clr:#2f3542">
+        <a href="#">
+          <i class="fa-solid fa-house"></i>
+          <span>Home</span>
+        </a>
+      </li>
+
+      <li style="--clr:#ff7979">
+        <a href="#">
+          <i class="fa-solid fa-droplet"></i>
+          <span>Drop</span>
+        </a>
+      </li>
+
+      <li style="--clr:#badc58">
+        <a href="#">
+          <i class="fa-solid fa-store"></i>
+          <span>Store</span>
+          <small class="badge">sale</small>
+        </a>
+      </li>
+
+      <li style="--clr:#ed4d4d">
+        <a href="#">
+          <i class="fa-solid fa-heart"></i>
+          <span>Wishlist</span>
+        </a>
+      </li>
+
+      <li style="--clr:#686de0">
+        <a href="#">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span>Cart</span>
+        </a>
+      </li>
+
+      <div class="indicator"></div>
+    </ul>
+  </nav>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
